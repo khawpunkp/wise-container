@@ -268,7 +268,7 @@ const servicesList = [
                class="mobile:min-w-65 relative flex flex-col items-end justify-end gap-4"
             >
                <img
-                  :src="`/images/products/${category.ref}/home.jpg`"
+                  :src="`/images/products/${category.ref}/home.webp`"
                   class="bg-brand-blue/50 flex aspect-square w-full items-center justify-center rounded-2xl object-cover text-white"
                />
 
@@ -425,7 +425,7 @@ const servicesList = [
                class="mobile:min-w-65 relative flex flex-col items-end justify-end gap-4"
             >
                <img
-                  :src="`/images/works/${work.ref}/1.jpg`"
+                  :src="`/images/works/${work.ref}/1.webp`"
                   class="bg-brand-blue/50 flex aspect-3/2 w-full items-center justify-center rounded-2xl text-white"
                />
 

@@ -96,7 +96,7 @@ const { t, lang } = useLang();
                      class="bg-brand-blue/50 flex aspect-square w-65 shrink-0 snap-center items-center justify-center overflow-hidden rounded-2xl"
                   >
                      <Image
-                        :src="`/images/products/${category.ref}/${product.ref}/${childIndex + 1}/${imageIndex}.jpg`"
+                        :src="`/images/products/${category.ref}/${product.ref}/${childIndex + 1}/${imageIndex}.webp`"
                         preview
                         class="size-full"
                         image-class="object-cover aspect-square"
@@ -128,7 +128,7 @@ const { t, lang } = useLang();
                            class="bg-brand-blue/50 mx-2 flex aspect-square shrink-0 items-center justify-center overflow-hidden rounded-2xl"
                         >
                            <Image
-                              :src="`/images/products/${category.ref}/${product.ref}/${imagesSetIndex + 1}/${imageIndex + 1}.jpg`"
+                              :src="`/images/products/${category.ref}/${product.ref}/${imagesSetIndex + 1}/${imageIndex + 1}.webp`"
                               preview
                               class="size-full"
                               image-class="object-cover aspect-square"

@@ -55,7 +55,7 @@ const { t } = useLang();
                :transition="{ duration: 0.5, ease: 'easeOut' }"
                class="bg-brand-blue/50 flex aspect-3/2 items-center justify-center overflow-hidden rounded-2xl"
             >
-               <Image :src="`/images/works/${work.ref}/${imageIndex}.jpg`" preview />
+               <Image :src="`/images/works/${work.ref}/${imageIndex}.webp`" preview />
             </Motion>
          </div>
       </div>
