@@ -1,52 +1,52 @@
 <script setup lang="ts">
-import bg from '@/assets/images/header-renting.png';
+import bg from '@/assets/images/header-renting.webp';
 
 const { t } = useLang();
 
 const servicesList = [
    {
       title: 'services.trade.title',
-      imgSrc: '/images/services/repair.png',
+      imgSrc: '/images/services/repair.webp',
       desc: 'services.trade.desc',
    },
    {
       title: 'services.transport.title',
-      imgSrc: '/images/services/transport.png',
+      imgSrc: '/images/services/transport.webp',
       desc: 'services.transport.desc',
    },
    {
       title: 'services.design.title',
-      imgSrc: '/images/services/design.png',
+      imgSrc: '/images/services/design.webp',
       desc: 'services.design.desc',
    },
    {
       title: 'services.yard.title',
-      imgSrc: '/images/services/yard.png',
+      imgSrc: '/images/services/yard.webp',
       desc: 'services.yard.desc',
    },
    {
       title: 'services.agentyard.title',
-      imgSrc: '/images/services/agentyard.png',
+      imgSrc: '/images/services/agentyard.webp',
       desc: 'services.agentyard.desc',
    },
    {
       title: 'services.freight.title',
-      imgSrc: '/images/services/freight.png',
+      imgSrc: '/images/services/freight.webp',
       desc: 'services.freight.desc',
    },
    {
       title: 'services.freezone.title',
-      imgSrc: '/images/services/freezone.png',
+      imgSrc: '/images/services/freezone.webp',
       desc: 'services.freezone.desc',
    },
    {
       title: 'services.customs.title',
-      imgSrc: '/images/services/customs.png',
+      imgSrc: '/images/services/customs.webp',
       desc: 'services.customs.desc',
    },
    {
       title: 'services.construct.title',
-      imgSrc: '/images/services/construct.png',
+      imgSrc: '/images/services/construct.webp',
       desc: 'services.construct.desc',
    },
 ];

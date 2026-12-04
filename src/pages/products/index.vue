@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import bg from '@/assets/images/header-products.png';
+import bg from '@/assets/images/header-products.webp';
 import productList from '@/assets/data-list/products/product-list.json';
 import { Image, Carousel } from 'primevue';
-import line from '@/assets/images/socials/line.png';
-import facebook from '@/assets/images/socials/facebook.png';
+import line from '@/assets/images/socials/line.webp';
+import facebook from '@/assets/images/socials/facebook.webp';
 const { t, lang } = useLang();
 </script>
 

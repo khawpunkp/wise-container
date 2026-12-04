@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import bg from '@/assets/images/header-contact.png';
-import qrCode from '@/assets/images/qr.png';
-import line from '@/assets/images/socials/line.png';
+import bg from '@/assets/images/header-contact.webp';
+import qrCode from '@/assets/images/qr.webp';
+import line from '@/assets/images/socials/line.webp';
 import { PhEnvelope, PhMapPin, PhPhone } from '@phosphor-icons/vue';
 
 const { t } = useLang();

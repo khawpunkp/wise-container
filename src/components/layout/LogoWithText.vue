@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import logo from '@/assets/images/logo.png';
+import logo from '@/assets/images/logo.webp';
 
 withDefaults(defineProps<{ size?: 'lg' | 'sm' }>(), {
    size: 'lg',

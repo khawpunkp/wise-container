@@ -1,19 +1,19 @@
 <script lang="ts" setup>
-import logoText from '@/assets/images/home/logo-text.png';
-import bannerBg from '@/assets/images/home/banner-bg.png';
-import visionBg from '@/assets/images/home/vision-bg.png';
-import review from '@/assets/images/home/review.png';
-import trade from '@/assets/images/home/service/trade.png';
-import transport from '@/assets/images/home/service/transport.png';
-import design from '@/assets/images/home/service/design.png';
-import yard from '@/assets/images/home/service/yard.png';
-import freezone from '@/assets/images/home/service/freezone.png';
-import freight from '@/assets/images/home/service/freight.png';
-import customs from '@/assets/images/home/service/customs.png';
-import construct from '@/assets/images/home/service/construct.png';
-import agentyard from '@/assets/images/home/service/agentyard.png';
-import qrCode from '@/assets/images/qr.png';
-import line from '@/assets/images/socials/line.png';
+import logoText from '@/assets/images/home/logo-text.webp';
+import bannerBg from '@/assets/images/home/banner-bg.webp';
+import visionBg from '@/assets/images/home/vision-bg.webp';
+import review from '@/assets/images/home/review.webp';
+import trade from '@/assets/images/home/service/trade.webp';
+import transport from '@/assets/images/home/service/transport.webp';
+import design from '@/assets/images/home/service/design.webp';
+import yard from '@/assets/images/home/service/yard.webp';
+import freezone from '@/assets/images/home/service/freezone.webp';
+import freight from '@/assets/images/home/service/freight.webp';
+import customs from '@/assets/images/home/service/customs.webp';
+import construct from '@/assets/images/home/service/construct.webp';
+import agentyard from '@/assets/images/home/service/agentyard.webp';
+import qrCode from '@/assets/images/qr.webp';
+import line from '@/assets/images/socials/line.webp';
 import {
    PhBlueprint,
    PhCaretRight,

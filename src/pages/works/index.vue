@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import Image from 'primevue/image';
-import bg from '@/assets/images/header-works.png';
+import bg from '@/assets/images/header-works.webp';
 import workList from '@/assets/data-list/works/works-list.json';
-import facebook from '@/assets/images/socials/facebook.png';
+import facebook from '@/assets/images/socials/facebook.webp';
 const { t } = useLang();
 </script>
 

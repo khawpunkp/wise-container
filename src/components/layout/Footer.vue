@@ -1,7 +1,7 @@
 <script lang="ts" setup>
-import facebook from '@/assets/images/socials/facebook.png';
-import instagram from '@/assets/images/socials/instagram.png';
-import tiktok from '@/assets/images/socials/tiktok.png';
+import facebook from '@/assets/images/socials/facebook.webp';
+import instagram from '@/assets/images/socials/instagram.webp';
+import tiktok from '@/assets/images/socials/tiktok.webp';
 import LogoWithText from './LogoWithText.vue';
 
 const socials = [
