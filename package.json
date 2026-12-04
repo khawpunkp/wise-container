@@ -3,6 +3,7 @@
    "version": "0.0.0",
    "private": true,
    "type": "module",
+   "packageManager": "yarn@1.22.22",
    "imports": {
       "#main.css": "./src/assets/main.css"
    },
