@@ -8,6 +8,7 @@ export {}
 /* prettier-ignore */
 declare module 'vue' {
   export interface GlobalComponents {
+    FadeImage: typeof import('./src/components/FadeImage.vue')['default']
     FlyoutDropdown: typeof import('./src/components/layout/FlyoutDropdown.vue')['default']
     Footer: typeof import('./src/components/layout/Footer.vue')['default']
     HorizontalScrollContainer: typeof import('./src/components/layout/HorizontalScrollContainer.vue')['default']

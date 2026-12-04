@@ -55,7 +55,14 @@ const { t } = useLang();
                :transition="{ duration: 0.5, ease: 'easeOut' }"
                class="bg-brand-blue/50 flex aspect-3/2 items-center justify-center overflow-hidden rounded-2xl"
             >
-               <Image :src="`/images/works/${work.ref}/${imageIndex}.webp`" preview />
+               <Image :src="`/images/works/${work.ref}/${imageIndex}.webp`" preview>
+                  <template #image="{ errorCallback }">
+                     <FadeImage
+                        :src="`/images/works/${work.ref}/${imageIndex}.webp`"
+                        @error="errorCallback"
+                     />
+                  </template>
+               </Image>
             </Motion>
          </div>
       </div>

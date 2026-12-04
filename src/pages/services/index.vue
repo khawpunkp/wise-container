@@ -88,10 +88,11 @@ const servicesList = [
             </Typography>
          </div>
          <div class="mobile:flex-col mobile:gap-4 flex gap-10">
-            <img
-               :src="item.imgSrc"
-               class="bg-brand-blue/50 mobile:min-w-0 mobile:w-full aspect-square w-120 shrink-0 rounded-2xl"
-            />
+            <div
+               class="bg-brand-blue/50 mobile:min-w-0 mobile:w-full aspect-square w-120 shrink-0 overflow-hidden rounded-2xl"
+            >
+               <FadeImage :src="item.imgSrc" class="size-full object-cover" />
+            </div>
             <Typography variant="H6" mobile-variant="Body1">{{ t(item.desc) }}</Typography>
          </div>
       </Motion>

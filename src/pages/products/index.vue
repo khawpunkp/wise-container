@@ -99,9 +99,17 @@ const { t, lang } = useLang();
                         :src="`/images/products/${category.ref}/${product.ref}/${childIndex + 1}/${imageIndex}.webp`"
                         preview
                         class="size-full"
-                        image-class="object-cover aspect-square"
                         :alt="`${product.label} - set ${childIndex + 1} - image ${imageIndex}`"
-                     />
+                     >
+                        <template #image="{ errorCallback }">
+                           <FadeImage
+                              :src="`/images/products/${category.ref}/${product.ref}/${childIndex + 1}/${imageIndex}.webp`"
+                              :alt="`${product.label} - set ${childIndex + 1} - image ${imageIndex}`"
+                              class="aspect-square object-cover"
+                              @error="errorCallback"
+                           />
+                        </template>
+                     </Image>
                   </div>
                </HorizontalScrollContainer>
                <Motion
@@ -131,9 +139,17 @@ const { t, lang } = useLang();
                               :src="`/images/products/${category.ref}/${product.ref}/${imagesSetIndex + 1}/${imageIndex + 1}.webp`"
                               preview
                               class="size-full"
-                              image-class="object-cover aspect-square"
                               :alt="`${product.label} - set ${imagesSetIndex + 1} - image ${imageIndex + 1}`"
-                           />
+                           >
+                              <template #image="{ errorCallback }">
+                                 <FadeImage
+                                    :src="`/images/products/${category.ref}/${product.ref}/${imagesSetIndex + 1}/${imageIndex + 1}.webp`"
+                                    :alt="`${product.label} - set ${imagesSetIndex + 1} - image ${imageIndex + 1}`"
+                                    class="aspect-square object-cover"
+                                    @error="errorCallback"
+                                 />
+                              </template>
+                           </Image>
                         </div>
                      </template>
                   </Carousel>

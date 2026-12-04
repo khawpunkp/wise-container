@@ -267,10 +267,12 @@ const servicesList = [
                :to="{ path: '/products', hash: `#${category.ref}` }"
                class="mobile:min-w-65 relative flex flex-col items-end justify-end gap-4"
             >
-               <img
-                  :src="`/images/products/${category.ref}/home.webp`"
-                  class="bg-brand-blue/50 flex aspect-square w-full items-center justify-center rounded-2xl object-cover text-white"
-               />
+               <div class="bg-brand-blue/50 aspect-square w-full overflow-hidden rounded-2xl">
+                  <FadeImage
+                     :src="`/images/products/${category.ref}/home.webp`"
+                     class="size-full object-cover"
+                  />
+               </div>
 
                <div
                   class="text-brand-blue mobile:absolute mobile:right-2 mobile:bottom-2 mobile:text-white mobile:bg-black/40 mobile:py-0.5 mobile:px-2 mobile:rounded-full flex w-fit items-center gap-2"
@@ -424,10 +426,12 @@ const servicesList = [
                :to="{ path: '/works', hash: `#${work.ref}` }"
                class="mobile:min-w-65 relative flex flex-col items-end justify-end gap-4"
             >
-               <img
-                  :src="`/images/works/${work.ref}/1.webp`"
-                  class="bg-brand-blue/50 flex aspect-3/2 w-full items-center justify-center rounded-2xl text-white"
-               />
+               <div class="bg-brand-blue/50 aspect-3/2 w-full overflow-hidden rounded-2xl">
+                  <FadeImage
+                     :src="`/images/works/${work.ref}/1.webp`"
+                     class="size-full object-cover"
+                  />
+               </div>
 
                <div
                   class="text-brand-blue mobile:absolute mobile:right-2 mobile:bottom-2 mobile:text-white mobile:bg-black/40 mobile:py-0.5 mobile:px-2 mobile:rounded-full flex w-fit items-center gap-2"
