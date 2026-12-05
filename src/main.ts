@@ -8,10 +8,16 @@ import { scrollBehavior } from './router';
 import PrimeVue from 'primevue/config';
 import Aura from '@primeuix/themes/aura';
 
-export const createApp = ViteSSG(App, { routes, scrollBehavior }, ({ app }) => {
-   app.use(PrimeVue, {
-      theme: {
-         preset: Aura,
-      },
-   });
-});
+const notFoundRedirect = { path: '/:pathMatch(.*)*', redirect: '/' };
+
+export const createApp = ViteSSG(
+   App,
+   { routes: [...routes, notFoundRedirect], scrollBehavior },
+   ({ app }) => {
+      app.use(PrimeVue, {
+         theme: {
+            preset: Aura,
+         },
+      });
+   },
+);
