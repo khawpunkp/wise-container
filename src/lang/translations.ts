@@ -52,6 +52,14 @@ export const messages: Record<Lang, Record<string, string>> = {
       'home.works.seeall': 'See All Works',
 
       'home.review.title': 'Reviews and Deliveries',
+      'home.review.1':
+         "#DeliveryReview #Update from our customer's site: rain in the morning, clear skies by late morning.\nHowever narrow the road, our transport team gets it done.",
+      'home.review.2':
+         '#HousingReview Another order delivered! #ContainerWorkerHousing\n2 units plus an empty container #StorageContainer\nThe rain did not stop delivery or installation. Many thanks to our customer in Nonthaburi!',
+      'home.review.3':
+         '#ShippingContainer Worker housing.. 50% balance paid, and the container is ready to go onto the trailer!',
+      'home.review.4':
+         '#ContainerForSacredObjects Ep.1, 20STD with a roll-up door\n#Update from a rush job on site!!',
 
       'products.title': 'Our Products',
       'product.worker': 'Container House',
@@ -209,6 +217,13 @@ export const messages: Record<Lang, Record<string, string>> = {
       'home.works.seeall': 'ดูผลงานทั้งหมด',
 
       'home.review.title': 'รีวิวและการส่งมอบ',
+      'home.review.1':
+         '#รีวิวส่งตู้ #Update หน้างานลูกค้าให้ดูค่า เช้าฝนตก สายๆฟ้าเริ่มโปร่ง\nทางแคบแค่ไหนก็ไม่เป็นผลเลยย ขนส่งเราเก่งอยู่แล้วว',
+      'home.review.2':
+         '#รีวิวที่พัก ส่งมอบเรียบร้อยอีกหนึ่งออเดอร์ #บ้านพักคนงานจากตู้คอนเทนเนอร์\n2 ตู้ และตู้เปล่า #ตู้คอนเทนเนอร์เก็บของ\nฝนตกไม่มีผลต่อการขนส่งและติดตั้งค่า ขอบคุณลูกค้าหน้างาน จังหวัดนนทบุรีมากๆเลยนะคะ',
+      'home.review.3': '#ตู้คอนเทนเนอร์ บ้านพักคนงาน.. โอน 50% ที่เหลือ พร้อมยกตู้ขึ้นหางเลยค่า',
+      'home.review.4':
+         '#ตู้ใส่วัตถุมงคล Ep.1 ขนาด 20STD แบบประตูบานม้วน\n#Update หน้างานฉบับงานเร่งง !!',
 
       'products.title': 'สินค้าของเรา',
       'product.worker': 'ตู้บ้านพักคนงาน',

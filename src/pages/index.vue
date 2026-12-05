@@ -508,9 +508,7 @@ const servicesList = [
                   class="review-card"
                >
                   <Typography class="mobile:text-[16px] text-[28px]">
-                     {{
-                        '#รีวิวส่งตู้ #Update หน้างานลูกค้าให้ดูค่า เช้าฝนตก สายๆฟ้าเริ่มโปร่ง\nทางแคบแค่ไหนก็ไม่เป็นผลเลยย ขนส่งเราเก่งอยู่แล้วว'
-                     }}
+                     {{ t('home.review.1') }}
                   </Typography>
                </Motion>
                <Motion
@@ -519,9 +517,7 @@ const servicesList = [
                   class="review-card mobile:ml-8 ml-12"
                >
                   <Typography variant="H6" mobile-variant="Body2">
-                     {{
-                        '#รีวิวที่พัก ส่งมอบเรียบร้อยอีกหนึ่งออเดอร์ #บ้านพักคนงานจากตู้คอนเทนเนอร์\n2 ตู้ และตู้เปล่า #ตู้คอนเทนเนอร์เก็บของ\nฝนตกไม่มีฝนต่อการขนส่งและติดตั้งค่า ขอบคุณลูกค้าหน้างาน จังหวัดนนทบุรีมากๆเลยนะคะ'
-                     }}
+                     {{ t('home.review.2') }}
                   </Typography>
                </Motion>
                <Motion
@@ -530,7 +526,7 @@ const servicesList = [
                   class="review-card mobile:ml-0 mobile:mr-8 ml-30"
                >
                   <Typography variant="H6" mobile-variant="Body2">
-                     {{ '#ตู้คอนเทนเนอร์ บ้านพักคนงาน.. โอน 50% ที่เหลือ พร้อยยกตู้ขึ้นหางเลยค่า' }}
+                     {{ t('home.review.3') }}
                   </Typography>
                </Motion>
                <Motion
@@ -539,9 +535,7 @@ const servicesList = [
                   class="review-card ml-12"
                >
                   <Typography variant="H6" mobile-variant="Body2">
-                     {{
-                        '#ตู้ใส่วัตถุมงคล Ep.1 ขนาด 20STD แบบประตูบานม้วน\n#Update หน้างานฉบับงานเร่งง !!'
-                     }}
+                     {{ t('home.review.4') }}
                   </Typography>
                </Motion>
             </Motion>
