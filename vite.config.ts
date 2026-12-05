@@ -48,7 +48,8 @@ export default defineConfig({
       },
    },
    ssgOptions: {
-      dirStyle: 'nested',
+      // Cloudflare Workers serves products.html at /products; products/index.html would redirect to /products/.
+      dirStyle: 'flat',
       includedRoutes(paths) {
          prerenderedPaths = paths.filter((path) => !path.includes(':') && !path.includes('*'));
          return prerenderedPaths;
