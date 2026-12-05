@@ -614,7 +614,7 @@ const servicesList = [
             <div class="info-card">
                <PhEnvelope weight="fill" size="28" color="#f38e12" class="shrink-0" />
                <div class="flex min-h-8 items-center">
-                  <Typography>{{ 'info@wisecontainers.com' }}</Typography>
+                  <Typography>{{ 'wisecontainer9@gmail.com' }}</Typography>
                </div>
             </div>
             <div
