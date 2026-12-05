@@ -165,7 +165,7 @@ export const messages: Record<Lang, Record<string, string>> = {
 
       'alt.image': 'Photo',
       'alt.review': 'Customer reviews and container deliveries by WISE CONTAINER',
-      'alt.line-qr': 'LINE QR code @wisecontainer',
+      'alt.line-qr': 'LINE QR code @451cwceq',
    },
    th: {
       'nav.home': 'หน้าแรก',
@@ -324,6 +324,6 @@ export const messages: Record<Lang, Record<string, string>> = {
 
       'alt.image': 'ภาพที่',
       'alt.review': 'รีวิวจากลูกค้าและการส่งมอบตู้คอนเทนเนอร์ของไวซ์ คอนเทนเนอร์',
-      'alt.line-qr': 'คิวอาร์โค้ด LINE @wisecontainer',
+      'alt.line-qr': 'คิวอาร์โค้ด LINE @451cwceq',
    },
 };

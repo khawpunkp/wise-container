@@ -621,7 +621,7 @@ const servicesList = [
                class="mobile:gap-4 mobile:flex-col-reverse mobile:mt-2 mobile:items-center flex w-full items-end gap-10"
             >
                <a
-                  href="https://line.me/ti/p/%40wisecontainer"
+                  href="https://line.me/ti/p/%40451cwceq"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="mobile:pr-3 mobile:h-12 flex h-14 w-fit cursor-pointer items-center gap-3 rounded-2xl bg-[#06c755] pr-6 pl-3"
@@ -629,7 +629,7 @@ const servicesList = [
                   <img :src="line" alt="" class="size-7" />
                   <div class="flex min-h-8 items-center">
                      <Typography weight="bold" class="text-white">
-                        {{ t('contact.line') }} {{ '@wisecontainer' }}
+                        {{ t('contact.line') }}
                      </Typography>
                   </div>
                </a>

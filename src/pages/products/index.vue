@@ -178,7 +178,7 @@ function imageAlt(product: Product, setIndex: number, imageNo: number) {
          </Typography>
          <div class="mobile:gap-2 flex w-full flex-row items-center justify-center gap-6">
             <a
-               href="https://line.me/ti/p/%40wisecontainer"
+               href="https://line.me/ti/p/%40451cwceq"
                target="_blank"
                rel="noopener noreferrer"
                class="mobile:flex-1 mobile:w-full mobile:pr-2 mobile:h-12 flex h-14 w-fit cursor-pointer items-center gap-3 rounded-2xl bg-[#06c755] pr-6 pl-3"

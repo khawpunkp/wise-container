@@ -24,5 +24,5 @@ export const clickMail = (mail: string) => {
 };
 
 export const clickLine = () => {
-   window.open(`https://line.me/ti/p/%40wisecontainer`, '_blank', 'noopener');
+   window.open(`https://line.me/ti/p/%40451cwceq`, '_blank', 'noopener');
 };
