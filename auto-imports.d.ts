@@ -7,6 +7,10 @@
 export {}
 declare global {
   const EffectScope: typeof import('vue')['EffectScope']
+  const OG_IMAGE: typeof import('./src/@const/seo/index')['OG_IMAGE']
+  const PAGE_SEO: typeof import('./src/@const/seo/index')['PAGE_SEO']
+  const SITE_NAME: typeof import('./src/@const/seo/index')['SITE_NAME']
+  const SITE_URL: typeof import('./src/@const/seo/index')['SITE_URL']
   const asyncComputed: typeof import('@vueuse/core')['asyncComputed']
   const autoResetRef: typeof import('@vueuse/core')['autoResetRef']
   const clickLine: typeof import('./src/utils/index')['clickLine']
@@ -97,6 +101,7 @@ declare global {
   const resolveComponent: typeof import('vue')['resolveComponent']
   const resolveRef: typeof import('@vueuse/core')['resolveRef']
   const resolveUnref: typeof import('@vueuse/core')['resolveUnref']
+  const restoreSavedLang: typeof import('./src/lang/composable/index')['restoreSavedLang']
   const shallowReactive: typeof import('vue')['shallowReactive']
   const shallowReadonly: typeof import('vue')['shallowReadonly']
   const shallowRef: typeof import('vue')['shallowRef']
@@ -217,6 +222,7 @@ declare global {
   const useOffsetPagination: typeof import('@vueuse/core')['useOffsetPagination']
   const useOnline: typeof import('@vueuse/core')['useOnline']
   const usePageLeave: typeof import('@vueuse/core')['usePageLeave']
+  const usePageSeo: typeof import('./src/utils/seo')['usePageSeo']
   const useParallax: typeof import('@vueuse/core')['useParallax']
   const useParentElement: typeof import('@vueuse/core')['useParentElement']
   const usePerformanceObserver: typeof import('@vueuse/core')['usePerformanceObserver']
@@ -312,6 +318,9 @@ declare global {
   // @ts-ignore
   export type { Lang } from './src/lang/translations'
   import('./src/lang/translations')
+  // @ts-ignore
+  export type { PageSeoKey } from './src/@const/seo/index'
+  import('./src/@const/seo/index')
 }
 
 // for vue template auto import
@@ -320,6 +329,10 @@ declare module 'vue' {
   interface GlobalComponents {}
   interface ComponentCustomProperties {
     readonly EffectScope: UnwrapRef<typeof import('vue')['EffectScope']>
+    readonly OG_IMAGE: UnwrapRef<typeof import('./src/@const/seo/index')['OG_IMAGE']>
+    readonly PAGE_SEO: UnwrapRef<typeof import('./src/@const/seo/index')['PAGE_SEO']>
+    readonly SITE_NAME: UnwrapRef<typeof import('./src/@const/seo/index')['SITE_NAME']>
+    readonly SITE_URL: UnwrapRef<typeof import('./src/@const/seo/index')['SITE_URL']>
     readonly asyncComputed: UnwrapRef<typeof import('@vueuse/core')['asyncComputed']>
     readonly autoResetRef: UnwrapRef<typeof import('@vueuse/core')['autoResetRef']>
     readonly clickLine: UnwrapRef<typeof import('./src/utils/index')['clickLine']>
@@ -410,6 +423,7 @@ declare module 'vue' {
     readonly resolveComponent: UnwrapRef<typeof import('vue')['resolveComponent']>
     readonly resolveRef: UnwrapRef<typeof import('@vueuse/core')['resolveRef']>
     readonly resolveUnref: UnwrapRef<typeof import('@vueuse/core')['resolveUnref']>
+    readonly restoreSavedLang: UnwrapRef<typeof import('./src/lang/composable/index')['restoreSavedLang']>
     readonly shallowReactive: UnwrapRef<typeof import('vue')['shallowReactive']>
     readonly shallowReadonly: UnwrapRef<typeof import('vue')['shallowReadonly']>
     readonly shallowRef: UnwrapRef<typeof import('vue')['shallowRef']>
@@ -530,6 +544,7 @@ declare module 'vue' {
     readonly useOffsetPagination: UnwrapRef<typeof import('@vueuse/core')['useOffsetPagination']>
     readonly useOnline: UnwrapRef<typeof import('@vueuse/core')['useOnline']>
     readonly usePageLeave: UnwrapRef<typeof import('@vueuse/core')['usePageLeave']>
+    readonly usePageSeo: UnwrapRef<typeof import('./src/utils/seo')['usePageSeo']>
     readonly useParallax: UnwrapRef<typeof import('@vueuse/core')['useParallax']>
     readonly useParentElement: UnwrapRef<typeof import('@vueuse/core')['useParentElement']>
     readonly usePerformanceObserver: UnwrapRef<typeof import('@vueuse/core')['usePerformanceObserver']>

@@ -1,5 +1,4 @@
-import { createRouter, createWebHistory, type RouterScrollBehavior } from 'vue-router';
-import { routes } from 'vue-router/auto-routes';
+import type { RouterScrollBehavior } from 'vue-router';
 
 function scrollToEl(selector: string, offset = 0) {
    const el = document.querySelector<HTMLElement>(selector);
@@ -22,7 +21,8 @@ function waitForEl(selector: string, tries = 10): Promise<boolean> {
    });
 }
 
-const scrollBehavior: RouterScrollBehavior = async (to, from, savedPosition) => {
+// The router itself is created by vite-ssg in main.ts.
+export const scrollBehavior: RouterScrollBehavior = async (to, from, savedPosition) => {
    if (savedPosition) return savedPosition;
 
    if (to.hash) {
@@ -32,11 +32,3 @@ const scrollBehavior: RouterScrollBehavior = async (to, from, savedPosition) => 
 
    return { left: 0, top: 0 };
 };
-
-const router = createRouter({
-   history: createWebHistory(),
-   routes,
-   scrollBehavior,
-});
-
-export default router;

@@ -154,6 +154,10 @@ export const messages: Record<Lang, Record<string, string>> = {
 
       'contact.opening.normal': 'Open Mon-Sat 08:30-17:30 (Closed Sun)',
       'contact.opening.24': 'Open 24 Hours',
+
+      'alt.image': 'Photo',
+      'alt.review': 'Customer reviews and container deliveries by WISE CONTAINER',
+      'alt.line-qr': 'LINE QR code @wisecontainer',
    },
    th: {
       'nav.home': 'หน้าแรก',
@@ -302,5 +306,9 @@ export const messages: Record<Lang, Record<string, string>> = {
       'contact.facebook': 'ติดต่อผ่าน Facebook ',
       'contact.opening.normal': 'เปิด จันทร์ - เสาร์ 08.30-17.30 น. (หยุด อาทิตย์)',
       'contact.opening.24': 'เปิด 24 ชม.',
+
+      'alt.image': 'ภาพที่',
+      'alt.review': 'รีวิวจากลูกค้าและการส่งมอบตู้คอนเทนเนอร์ของไวซ์ คอนเทนเนอร์',
+      'alt.line-qr': 'คิวอาร์โค้ด LINE @wisecontainer',
    },
 };

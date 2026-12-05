@@ -4,6 +4,7 @@ import bg from '@/assets/images/header-works.webp';
 import workList from '@/assets/data-list/works/works-list.json';
 import facebook from '@/assets/images/socials/facebook.webp';
 const { t } = useLang();
+usePageSeo('works');
 </script>
 
 <template>
@@ -55,10 +56,15 @@ const { t } = useLang();
                :transition="{ duration: 0.5, ease: 'easeOut' }"
                class="bg-brand-blue/50 flex aspect-3/2 items-center justify-center overflow-hidden rounded-2xl"
             >
-               <Image :src="`/images/works/${work.ref}/${imageIndex}.webp`" preview>
+               <Image
+                  :src="`/images/works/${work.ref}/${imageIndex}.webp`"
+                  :alt="`${t(work.title)} - ${t('alt.image')} ${imageIndex}`"
+                  preview
+               >
                   <template #image="{ errorCallback }">
                      <FadeImage
                         :src="`/images/works/${work.ref}/${imageIndex}.webp`"
+                        :alt="`${t(work.title)} - ${t('alt.image')} ${imageIndex}`"
                         @error="errorCallback"
                      />
                   </template>
@@ -72,7 +78,7 @@ const { t } = useLang();
          rel="noopener noreferrer"
          class="mobile:pr-3 mobile:h-12 flex h-14 w-fit cursor-pointer items-center gap-3 rounded-2xl bg-[#0866ff] pr-6 pl-3"
       >
-         <img :src="facebook" class="size-6" />
+         <img :src="facebook" alt="" class="size-6" />
          <div class="flex min-h-8 items-center">
             <Typography variant="H6" mobile-variant="Body1" weight="bold" class="text-white">
                {{ t('works.seemore') }}

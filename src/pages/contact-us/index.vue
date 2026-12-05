@@ -5,6 +5,7 @@ import line from '@/assets/images/socials/line.webp';
 import { PhEnvelope, PhMapPin, PhPhone } from '@phosphor-icons/vue';
 
 const { t } = useLang();
+usePageSeo('contact');
 
 const data = [
    {
@@ -142,14 +143,14 @@ const data = [
                      rel="noopener noreferrer"
                      class="mobile:pr-3 mobile:h-12 flex h-14 w-fit cursor-pointer items-center gap-3 rounded-2xl bg-[#06c755] pr-6 pl-3"
                   >
-                     <img :src="line" class="size-7" />
+                     <img :src="line" alt="" class="size-7" />
                      <div class="flex min-h-8 items-center">
                         <Typography weight="bold" class="text-white">
                            {{ t('contact.line') }} {{ '@wisecontainer' }}
                         </Typography>
                      </div>
                   </a>
-                  <img :src="qrCode" class="size-50 rounded-2xl border-2" />
+                  <img :src="qrCode" :alt="t('alt.line-qr')" class="size-50 rounded-2xl border-2" />
                </div>
             </div>
          </div>

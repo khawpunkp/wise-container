@@ -2,6 +2,7 @@
 import bg from '@/assets/images/header-renting.webp';
 
 const { t } = useLang();
+usePageSeo('services');
 
 const servicesList = [
    {
@@ -91,7 +92,7 @@ const servicesList = [
             <div
                class="bg-brand-blue/50 mobile:min-w-0 mobile:w-full aspect-square w-120 shrink-0 overflow-hidden rounded-2xl"
             >
-               <FadeImage :src="item.imgSrc" class="size-full object-cover" />
+               <FadeImage :src="item.imgSrc" :alt="t(item.title)" class="size-full object-cover" />
             </div>
             <Typography variant="H6" mobile-variant="Body1">{{ t(item.desc) }}</Typography>
          </div>

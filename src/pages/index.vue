@@ -34,6 +34,7 @@ import workList from '@/assets/data-list/works/works-list.json';
 import { motion, stagger } from 'motion-v';
 
 const { t, lang } = useLang();
+usePageSeo('home');
 
 const servicesList = [
    { bg: trade, icon: PhHandshake, desc: 'home.services.trade' },
@@ -68,6 +69,7 @@ const servicesList = [
       </div>
       <img
          :src="logoText"
+         alt="WISE CONTAINER"
          class="mobile:relative mobile:aspect-square mobile:size-full mobile:mt-6 mobile:p-0 pointer-events-none absolute right-0 bottom-0 size-180 shrink-0 object-contain p-20"
       />
       <div class="mobile:p-5 flex w-full max-w-400 flex-1 items-center justify-start">
@@ -270,6 +272,7 @@ const servicesList = [
                <div class="bg-brand-blue/50 aspect-square w-full overflow-hidden rounded-2xl">
                   <FadeImage
                      :src="`/images/products/${category.ref}/home.webp`"
+                     :alt="t(category.label)"
                      class="size-full object-cover"
                   />
                </div>
@@ -429,6 +432,7 @@ const servicesList = [
                <div class="bg-brand-blue/50 aspect-3/2 w-full overflow-hidden rounded-2xl">
                   <FadeImage
                      :src="`/images/works/${work.ref}/1.webp`"
+                     :alt="t(work.title)"
                      class="size-full object-cover"
                   />
                </div>
@@ -545,6 +549,7 @@ const servicesList = [
                :variants="opacityVariant"
                :transition="{ duration: 0.5, ease: 'easeOut' }"
                :src="review"
+               :alt="t('alt.review')"
                class="max-h-150 shrink-0 rounded-4xl shadow-md"
             />
          </Motion>
@@ -627,14 +632,14 @@ const servicesList = [
                   rel="noopener noreferrer"
                   class="mobile:pr-3 mobile:h-12 flex h-14 w-fit cursor-pointer items-center gap-3 rounded-2xl bg-[#06c755] pr-6 pl-3"
                >
-                  <img :src="line" class="size-7" />
+                  <img :src="line" alt="" class="size-7" />
                   <div class="flex min-h-8 items-center">
                      <Typography weight="bold" class="text-white">
                         {{ t('contact.line') }} {{ '@wisecontainer' }}
                      </Typography>
                   </div>
                </a>
-               <img :src="qrCode" class="size-50 rounded-2xl border-2" />
+               <img :src="qrCode" :alt="t('alt.line-qr')" class="size-50 rounded-2xl border-2" />
             </div>
          </div>
       </div>

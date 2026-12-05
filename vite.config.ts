@@ -1,6 +1,19 @@
+/// <reference types="vite-ssg" />
 import { fileURLToPath, URL } from 'node:url';
+import { writeFileSync } from 'node:fs';
 
 import { defineConfig } from 'vite';
+import { SITE_URL } from './src/@const/seo';
+
+let prerenderedPaths: string[] = [];
+
+function writeSitemap() {
+   const urls = prerenderedPaths
+      .map((path) => `   <url><loc>${SITE_URL}${path}</loc></url>`)
+      .join('\n');
+   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
+   writeFileSync(fileURLToPath(new URL('./dist/sitemap.xml', import.meta.url)), xml);
+}
 import vue from '@vitejs/plugin-vue';
 import tailwindcss from '@tailwindcss/vite';
 import VueRouter from 'unplugin-vue-router/vite';
@@ -33,5 +46,13 @@ export default defineConfig({
       alias: {
          '@': fileURLToPath(new URL('./src', import.meta.url)),
       },
+   },
+   ssgOptions: {
+      dirStyle: 'nested',
+      includedRoutes(paths) {
+         prerenderedPaths = paths.filter((path) => !path.includes(':') && !path.includes('*'));
+         return prerenderedPaths;
+      },
+      onFinished: writeSitemap,
    },
 });

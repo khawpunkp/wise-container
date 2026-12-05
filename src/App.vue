@@ -1,5 +1,12 @@
 <script setup lang="ts">
+import { useHead } from '@unhead/vue';
+
 const route = useRoute();
+const { lang } = useLang();
+
+useHead({ title: SITE_NAME, htmlAttrs: { lang } });
+
+onMounted(restoreSavedLang);
 </script>
 
 <template>

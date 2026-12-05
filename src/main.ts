@@ -1,19 +1,17 @@
 import './assets/main.css';
 
-import { createApp } from 'vue';
+import { ViteSSG } from 'vite-ssg';
+import { routes } from 'vue-router/auto-routes';
 
 import App from './App.vue';
-import router from './router';
+import { scrollBehavior } from './router';
 import PrimeVue from 'primevue/config';
 import Aura from '@primeuix/themes/aura';
 
-const app = createApp(App);
-
-app.use(router);
-app.use(PrimeVue, {
-   theme: {
-      preset: Aura,
-   },
+export const createApp = ViteSSG(App, { routes, scrollBehavior }, ({ app }) => {
+   app.use(PrimeVue, {
+      theme: {
+         preset: Aura,
+      },
+   });
 });
-
-app.mount('#app');

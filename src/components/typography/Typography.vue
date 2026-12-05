@@ -38,6 +38,25 @@ const typoVariants = cva(baseStyle, {
    },
 });
 
+// CSS breakpoint instead of window.innerWidth, so prerendered HTML matches on every screen size.
+const mobileVariants = cva('', {
+   variants: {
+      variant: {
+         H1: 'mobile:text-[96px]',
+         H2: 'mobile:text-[60px]',
+         H3: 'mobile:text-[48px]',
+         H4: 'mobile:text-[34px]',
+         H5: 'mobile:text-[24px]',
+         H6: 'mobile:text-[20px]',
+
+         Body1: 'mobile:text-[16px]',
+         Body2: 'mobile:text-[14px]',
+
+         Caption: 'mobile:text-[12px]',
+      },
+   },
+});
+
 type TypoVariants = VariantProps<typeof typoVariants>;
 
 interface Props {
@@ -52,14 +71,19 @@ const props = withDefaults(defineProps<Props>(), {
    as: 'p',
 });
 
-const appliedVariant =
-   typeof window !== 'undefined' && window.innerWidth <= 600
-      ? props.mobileVariant || props.variant
-      : props.variant;
 </script>
 
 <template>
-   <component :is="as" :class="cn(typoVariants({ variant: appliedVariant, weight }), props.class)">
+   <component
+      :is="as"
+      :class="
+         cn(
+            typoVariants({ variant, weight }),
+            mobileVariant && mobileVariants({ variant: mobileVariant }),
+            props.class,
+         )
+      "
+   >
       <slot />
    </component>
 </template>

@@ -5,6 +5,15 @@ import { Image, Carousel } from 'primevue';
 import line from '@/assets/images/socials/line.webp';
 import facebook from '@/assets/images/socials/facebook.webp';
 const { t, lang } = useLang();
+usePageSeo('products');
+
+type Product = (typeof productList)[number]['children'][number];
+
+// Numbers images across all sets of a product, so set 2 continues after set 1.
+function imageAlt(product: Product, setIndex: number, imageNo: number) {
+   const before = product.images.slice(0, setIndex).reduce((sum, set) => sum + set.imagesLength, 0);
+   return `${t(product.label)} - ${t('alt.image')} ${before + imageNo}`;
+}
 </script>
 
 <template>
@@ -87,7 +96,6 @@ const { t, lang } = useLang();
                   in-view="visible"
                   :in-view-options="{ once: true }"
                   :transition="{ duration: 0.5, ease: 'easeOut' }"
-                  v-dragscroll
                   container-class="mobile:flex hidden"
                >
                   <div
@@ -99,12 +107,12 @@ const { t, lang } = useLang();
                         :src="`/images/products/${category.ref}/${product.ref}/${childIndex + 1}/${imageIndex}.webp`"
                         preview
                         class="size-full"
-                        :alt="`${product.label} - set ${childIndex + 1} - image ${imageIndex}`"
+                        :alt="imageAlt(product, childIndex, imageIndex)"
                      >
                         <template #image="{ errorCallback }">
                            <FadeImage
                               :src="`/images/products/${category.ref}/${product.ref}/${childIndex + 1}/${imageIndex}.webp`"
-                              :alt="`${product.label} - set ${childIndex + 1} - image ${imageIndex}`"
+                              :alt="imageAlt(product, childIndex, imageIndex)"
                               class="aspect-square object-cover"
                               @error="errorCallback"
                            />
@@ -139,12 +147,12 @@ const { t, lang } = useLang();
                               :src="`/images/products/${category.ref}/${product.ref}/${imagesSetIndex + 1}/${imageIndex + 1}.webp`"
                               preview
                               class="size-full"
-                              :alt="`${product.label} - set ${imagesSetIndex + 1} - image ${imageIndex + 1}`"
+                              :alt="imageAlt(product, imagesSetIndex, imageIndex + 1)"
                            >
                               <template #image="{ errorCallback }">
                                  <FadeImage
                                     :src="`/images/products/${category.ref}/${product.ref}/${imagesSetIndex + 1}/${imageIndex + 1}.webp`"
-                                    :alt="`${product.label} - set ${imagesSetIndex + 1} - image ${imageIndex + 1}`"
+                                    :alt="imageAlt(product, imagesSetIndex, imageIndex + 1)"
                                     class="aspect-square object-cover"
                                     @error="errorCallback"
                                  />
@@ -175,7 +183,7 @@ const { t, lang } = useLang();
                rel="noopener noreferrer"
                class="mobile:flex-1 mobile:w-full mobile:pr-2 mobile:h-12 flex h-14 w-fit cursor-pointer items-center gap-3 rounded-2xl bg-[#06c755] pr-6 pl-3"
             >
-               <img :src="line" class="size-7" />
+               <img :src="line" alt="" class="size-7" />
                <div class="flex min-h-8 items-center text-white">
                   <Typography variant="H6" weight="bold" class="mobile:hidden flex">
                      {{ t('contact.line') }}
@@ -191,7 +199,7 @@ const { t, lang } = useLang();
                rel="noopener noreferrer"
                class="mobile:flex-1 mobile:w-full mobile:pr-3 mobile:h-12 flex h-14 w-fit cursor-pointer items-center gap-3 rounded-2xl bg-[#0866ff] pr-6 pl-3"
             >
-               <img :src="facebook" class="size-7" />
+               <img :src="facebook" alt="" class="size-7" />
                <div class="flex min-h-8 items-center text-white">
                   <Typography variant="H6" weight="bold" class="mobile:hidden e flex">
                      {{ t('contact.facebook') }}

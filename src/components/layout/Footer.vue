@@ -5,9 +5,9 @@ import tiktok from '@/assets/images/socials/tiktok.webp';
 import LogoWithText from './LogoWithText.vue';
 
 const socials = [
-   { logo: facebook, link: 'https://www.facebook.com/61575234320876' },
-   { logo: instagram, link: 'https://www.instagram.com/wise.container' },
-   { logo: tiktok, link: 'https://www.tiktok.com/@wise.container' },
+   { logo: facebook, name: 'Facebook', link: 'https://www.facebook.com/61575234320876' },
+   { logo: instagram, name: 'Instagram', link: 'https://www.instagram.com/wise.container' },
+   { logo: tiktok, name: 'TikTok', link: 'https://www.tiktok.com/@wise.container' },
 ];
 
 const { t } = useLang();
@@ -33,7 +33,7 @@ const { t } = useLang();
                rel="noopener noreferrer"
                class="flex items-center justify-center"
             >
-               <img :src="item.logo" class="size-6 object-contain" />
+               <img :src="item.logo" :alt="item.name" class="size-6 object-contain" />
             </a>
          </div>
          <Typography variant="Caption" class="mobile:flex hidden">
